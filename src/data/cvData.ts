@@ -44,19 +44,40 @@ export const cvData = {
         company: "GIPSA-lab, CNRS / Université Grenoble Alpes",
         location: "Grenoble, France",
         date: "Avr. 2026 -- présent",
+        tags: ["MPC", "Vision par Ordinateur", "Filtre de Kalman", "YOLOv8", "DeepSORT", "ByteTrack", "RT-DETR", "Python"],
         description: [
           "Développement d'une chaîne de contrôle adaptatif du taux de traitement intégrant la détection d'objets (RT-DETR / YOLOv8) et le suivi multi-objets (DeepSORT / ByteTrack) sur des benchmarks standard.",
           "Conception d'un cadre d'optimisation MPC piloté par des estimations d'incertitude du filtre de Kalman en temps réel pour ajuster dynamiquement le taux de traitement et quantifier les compromis énergie--précision."
         ]
       },
       {
-        title: "Stagiaire Ingénieur (Mécanique & Gestion de Projets)",
-        company: "Mantrac Group & Guardian Glass",
-        location: "Égypte",
-        date: "2023 -- 2024",
+        title: "Stagiaire Ingénieur Mécanique",
+        company: "Mantrac Group",
+        location: "Alexandrie, Égypte",
+        date: "2024",
+        tags: ["Moteurs Diesel", "Hydraulique", "Groupe Motopropulseur", "Caterpillar", "Maintenance Préventive"],
         description: [
-          "Mantrac : Réalisé des diagnostics et opérations de maintenance sur moteurs diesel Caterpillar et sous-systèmes hydrauliques.",
-          "Guardian Glass : Contribué à l'exécution de projets industriels via l'analyse des risques, la documentation des processus et l'analyse de données."
+          "Diagnostics et maintenance préventive sur moteurs diesel (compression, alimentation carburant, tests d'injecteurs), dépannage de circuits hydrauliques (pompes, vannes de contrôle, actionneurs), et étude des sous-systèmes de transmission, y compris convertisseurs de couple, différentiels et réducteurs finaux."
+        ]
+      },
+      {
+        title: "Stagiaire Ingénieur Maintenance Lignes Pétrolières",
+        company: "PetroMaint",
+        location: "Alexandrie, Égypte",
+        date: "2024",
+        tags: ["Équipements Statiques", "Équipements Rotatifs", "Systèmes de Tuyauterie", "Maintenance Industrielle"],
+        description: [
+          "Stage sur des sites d'infrastructure pétrolière couvrant les équipements statiques (réservoirs sous pression, échangeurs de chaleur — normes ASME, évaluation d'épaisseur) et les équipements rotatifs (pompes centrifuges et volumétriques, ventilateurs, moteurs). Étude des systèmes de tuyauterie industrielle : codes couleurs, spécifications de classe, brides et documentation de maintenance."
+        ]
+      },
+      {
+        title: "Stagiaire Gestion de Projets Industriels",
+        company: "Guardian Glass",
+        location: "Le Caire, Égypte",
+        date: "2023",
+        tags: ["Gestion de Projets", "Analyse de Risques", "Chaîne Logistique", "Agile", "Waterfall"],
+        description: [
+          "Intégré au département de gestion de projets d'une usine de verre plat. Contribution à des projets industriels via l'analyse de risques, la coordination de la chaîne logistique et le suivi des délais d'approvisionnement. Étude des méthodologies Waterfall et Agile, participation à des réunions transversales entre ingénierie, achats et opérations."
         ]
       }
     ],
@@ -118,6 +139,20 @@ export const cvData = {
         date: "2024",
         tags: ["Intégration Capteurs", "Arduino", "Comportement Autonome", "Robotique Compétitive"],
         description: "Robot conçu pour le combat sumo autonome consistant à détecter et pousser l'adversaire hors d'un cercle sans aucun contrôle humain à distance, nécessitant de réelles contraintes en temps réel. Le système embarqué incluait des capteurs infrarouges (proximité et ligne). La logique a mis en œuvre une machine à états finis avec plusieurs modes (Recherche, Attaque, Retraite) avec règles de priorité lors de l'évitement du bord. La solution fut programmée en bare-metal C sur un microcontrôleur AVR avec un temps de boucle inframilliseconde."
+      },
+      {
+        title: "Bras Robotique : Cinématique, Dynamique et Planification de Trajectoire",
+        context: "Université d'Alexandrie",
+        date: "2024",
+        tags: ["MATLAB", "Simulink", "Cinématique Directe", "Cinématique Inverse", "Dynamique", "Planification de Trajectoire", "SolidWorks"],
+        description: "Conception d'un bras robotique multi-DDL sous SolidWorks puis développement d'un modèle cinématique et dynamique complet sous MATLAB/Simulink. La cinématique directe a été dérivée par la convention de Denavit–Hartenberg ; la cinématique inverse a été résolue analytiquement et numériquement. La modélisation dynamique a utilisé la formulation lagrangienne pour dériver les équations du mouvement (inertie, Coriolis, centrifuge, gravité). La planification de trajectoire a employé des polynômes cubiques et quintiques en espace articulaire, garantissant un mouvement lisse et limité en jerk entre les points de passage."
+      },
+      {
+        title: "Modélisation et Commande de Système de Suspension",
+        context: "Université d'Alexandrie",
+        date: "2024",
+        tags: ["MATLAB", "Simulink", "Systèmes de Commande", "Vibration", "Suspension Active", "PID"],
+        description: "Modélisation d'un système de suspension quart-de-véhicule sous MATLAB/Simulink capturant la dynamique masse-ressort-amortisseur soumise à des excitations routières. L'analyse fréquentielle a caractérisé les fréquences naturelles et les taux d'amortissement. Un contrôleur de suspension active a ensuite été conçu pour ajuster la force d'amortissement selon l'accélération verticale mesurée et la déflexion de suspension, validé sur divers profils routiers."
       }
     ],
 
@@ -191,22 +226,43 @@ export const cvData = {
     experience: [
       {
         title: "Research Intern -- Energy-Efficient Object Tracking via MPC",
-        company: "GIPSA Lab, CNRS / Université Grenoble Alpes",
+        company: "GIPSA-lab, CNRS / Université Grenoble Alpes",
         location: "Grenoble, France",
         date: "Apr 2026 -- Present",
+        tags: ["MPC", "Computer Vision", "Kalman Filter", "YOLOv8", "DeepSORT", "ByteTrack", "RT-DETR", "Python"],
         description: [
           "Developing an adaptive frame rate control pipeline integrating object detection (RT-DETR / YOLOv8) and multi-object tracking (DeepSORT / ByteTrack) on standard benchmarks.",
           "Designing an MPC optimisation framework driven by real-time Kalman filter uncertainty estimates to dynamically adjust the processing rate and quantify energy--accuracy trade-offs."
         ]
       },
       {
-        title: "Engineering Intern (Mechanical & Project Mgmt)",
-        company: "Mantrac Group & Guardian Glass",
-        location: "Egypt",
-        date: "2023 -- 2024",
+        title: "Mechanical Engineer Intern",
+        company: "Mantrac Group",
+        location: "Alexandria, Egypt",
+        date: "2024",
+        tags: ["Diesel Engines", "Hydraulics", "Powertrain", "Caterpillar", "Preventive Maintenance"],
         description: [
-          "Mantrac: Performed diagnostics and maintenance on Caterpillar diesel engines and hydraulic subsystems.",
-          "Guardian Glass: Contributed to industrial project execution through risk assessment, workflow documentation, and process data analysis."
+          "Performed diagnostics and preventive maintenance on diesel engines (compression, fuel delivery, injector testing), troubleshot hydraulic circuits (pumps, control valves, actuators), and studied powertrain subsystems including torque converters, differentials, and final drives. Gained practical experience with industrial maintenance documentation standards and field service tooling."
+        ]
+      },
+      {
+        title: "Petrol Lines Maintenance Engineer Intern",
+        company: "PetroMaint",
+        location: "Alexandria, Egypt",
+        date: "2024",
+        tags: ["Static Equipment", "Rotating Equipment", "Piping Systems", "Industrial Maintenance"],
+        description: [
+          "Internship across active petroleum infrastructure sites covering static equipment (pressure vessels, storage tanks, heat exchangers — inspection, ASME standards, wall thickness assessment) and rotating equipment (centrifugal and positive displacement pumps, fans, motors — failure signatures, maintenance intervals). Also studied industrial piping systems: colour coding standards, pipe class specifications, flange ratings, and multi-line maintenance documentation systems."
+        ]
+      },
+      {
+        title: "Engineering Project Management Intern",
+        company: "Guardian Glass",
+        location: "Cairo, Egypt",
+        date: "2023",
+        tags: ["Project Management", "Risk Assessment", "Supply Chain", "Agile", "Waterfall"],
+        description: [
+          "Embedded within the project management department of a flat glass manufacturing facility. Contributed to active industrial projects through risk assessment, supply chain coordination, and tracking material lead times against project schedules. Studied Waterfall and Agile methodologies and participated in cross-functional meetings between engineering, procurement, and operations teams."
         ]
       }
     ],
@@ -268,6 +324,20 @@ export const cvData = {
         date: "2024",
         tags: ["Sensor Integration", "Arduino", "Autonomous Behaviour", "Competition Robotics"],
         description: "Built for autonomous sumo competition, where two robots attempt to push each other out of a circular ring. The robot integrated IR proximity sensors for opponent detection, IR line sensors for boundary detection, and encoder feedback. The embedded control logic implemented a finite state machine with distinct modes: search, attack, and retreat. Conflicting priorities like simultaneous boundary and opponent detection were handled with strict priority rules. The system ran bare-metal C on an AVR microcontroller with sub-millisecond loop timing."
+      },
+      {
+        title: "Robotic Arm: Kinematics, Dynamics & Trajectory Planning",
+        context: "Alexandria University",
+        date: "2024",
+        tags: ["MATLAB", "Simulink", "Forward Kinematics", "Inverse Kinematics", "Dynamics", "Trajectory Planning", "SolidWorks"],
+        description: "Designed a multi-DOF robotic arm in SolidWorks then developed a complete kinematic and dynamic model in MATLAB/Simulink. Forward kinematics were derived using the Denavit–Hartenberg convention; inverse kinematics were implemented both analytically and numerically. Dynamic modelling used the Lagrangian formulation to derive equations of motion accounting for inertia, Coriolis, centrifugal, and gravitational terms. Trajectory planning used cubic and quintic polynomial interpolation in joint space, ensuring smooth jerk-limited motion between waypoints — validated in Simulink against the dynamic model."
+      },
+      {
+        title: "Suspension System Modelling and Control",
+        context: "Alexandria University",
+        date: "2024",
+        tags: ["MATLAB", "Simulink", "Control Systems", "Vibration", "Active Suspension", "PID"],
+        description: "Modelled a quarter-car bus suspension system in MATLAB/Simulink capturing the two-mass spring-damper dynamics under road excitation inputs. Frequency-domain analysis characterised natural frequencies and damping ratios, identifying the ride comfort vs. road-holding trade-off in passive suspension tuning. An active suspension controller was then designed to adjust damping force in response to measured body acceleration and suspension deflection, and validated across road profiles of varying roughness and speed — demonstrating improved vertical body acceleration against the passive baseline."
       }
     ],
 

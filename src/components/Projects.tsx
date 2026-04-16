@@ -6,7 +6,7 @@ import { cvData } from '@/data/cvData';
 import { motion } from 'framer-motion';
 import { Cpu, Bot, Radar, Layers, Plane, ChevronDown, ChevronUp, CircuitBoard, Database, Wrench, ShieldAlert, Zap, Monitor, Navigation } from 'lucide-react';
 
-const icons = [Plane, ShieldAlert, Navigation, Database, Bot, Layers, CircuitBoard, Zap];
+const icons = [Plane, ShieldAlert, Navigation, Database, Bot, Layers, CircuitBoard, Zap, Cpu, Radar];
 
 export default function Projects() {
   const { language } = useLanguage();
