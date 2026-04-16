@@ -14,7 +14,8 @@ export default function Skills() {
     { title: 'Programming', items: data.programming.split(', ') },
     { title: 'Robotics', items: data.robotics.split(', ') },
     { title: 'Embedded & Hardware', items: data.hardware.split(', ') },
-    { title: 'Tools', items: data.tools.split(', ') }
+    { title: 'Tools', items: data.tools.split(', ') },
+    { title: (cvData[language].nav as any).languages || 'Languages', items: cvData[language].languages.split(', ') }
   ];
 
   return (

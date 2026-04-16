@@ -9,7 +9,8 @@ export const cvData = {
       projects: "Projets",
       skills: "Compétences",
       contact: "Contact",
-      resume: "Télécharger CV"
+      resume: "Télécharger CV",
+      languages: "Langues"
     },
     personal: {
       name: "Mortada MOGHAZY",
@@ -194,7 +195,8 @@ export const cvData = {
       projects: "Projects",
       skills: "Skills",
       contact: "Contact",
-      resume: "Download CV"
+      resume: "Download CV",
+      languages: "Languages"
     },
     personal: {
       name: "Mortada MOGHAZY",

@@ -4,12 +4,12 @@ import React from 'react';
 import { useLanguage } from '@/context/LanguageContext';
 import { cvData } from '@/data/cvData';
 import { motion } from 'framer-motion';
-import { GraduationCap } from 'lucide-react';
+import { GraduationCap, Languages } from 'lucide-react';
 
 export default function About() {
   const { language } = useLanguage();
   const data = cvData[language];
-  const t = data.nav;
+  const t = data.nav as any;
 
   return (
     <section id="about" className="section-container">
@@ -44,6 +44,21 @@ export default function About() {
           </motion.div>
         ))}
       </div>
+
+      <motion.div 
+        style={{ marginTop: '4rem' }}
+        initial={{ opacity: 0, y: 20 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true }}
+        transition={{ duration: 0.5, delay: 0.5 }}
+      >
+        <h3 style={{ fontSize: '1.8rem', color: '#00ff88', marginBottom: '1.5rem', display: 'flex', alignItems: 'center', gap: '0.8rem' }}>
+          <Languages size={28} /> {t.languages}
+        </h3>
+        <p className="glass-panel" style={{ padding: '1.5rem', color: 'var(--text-secondary)', fontSize: '1.1rem', borderLeft: '4px solid #00ff88' }}>
+          {data.languages}
+        </p>
+      </motion.div>
     </section>
   );
 }
