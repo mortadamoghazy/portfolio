@@ -18,7 +18,7 @@ const LinkedinIcon = () => (
 );
 
 function ParticleBackground(props: any) {
-  const ref = useRef<any>();
+  const ref = useRef<any>(null);
   // Generate random points in a sphere
   const sphere = random.inSphere(new Float32Array(5001), { radius: 1.5 });
 
