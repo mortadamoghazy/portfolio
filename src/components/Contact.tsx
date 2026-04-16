@@ -14,10 +14,37 @@ export default function Contact() {
 
   // Form handling state
   const [submitted, setSubmitted] = useState(false);
+  const [loading, setLoading] = useState(false);
 
-  const handleSubmit = (e: React.FormEvent) => {
-    // This connects to Web3Forms - user needs to replace YOUR_ACCESS_KEY_HERE
-    // Fallback: It will redirect to web3forms error page until a real key is provided
+  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    setLoading(true);
+    
+    const formData = new FormData(e.currentTarget);
+    const object = Object.fromEntries(formData);
+    const json = JSON.stringify(object);
+
+    try {
+      const response = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: json,
+      });
+      const result = await response.json();
+      if (result.success) {
+        setSubmitted(true);
+      } else {
+        alert("Something went wrong. Please try again.");
+      }
+    } catch (error) {
+      console.error(error);
+      alert("An error occurred while sending the message.");
+    } finally {
+      setLoading(false);
+    }
   };
 
   return (
@@ -65,16 +92,20 @@ export default function Contact() {
         >
           {submitted ? (
             <div style={{ textAlign: 'center', padding: '3rem 0', color: 'var(--accent-primary)' }}>
-              <h3>{data.success}</h3>
+              <motion.h3 
+                initial={{ opacity: 0, scale: 0.8 }}
+                animate={{ opacity: 1, scale: 1 }}
+                transition={{ duration: 0.5 }}
+              >
+                {data.success}
+              </motion.h3>
             </div>
           ) : (
             <form 
-              action="https://api.web3forms.com/submit" 
-              method="POST"
+              onSubmit={handleSubmit}
               style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem' }}
             >
-              {/* NOTE: Replace this value with actual Web3Forms Access Key */}
-              <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE" />
+              <input type="hidden" name="access_key" value="c7bfe525-9040-4bb4-ad96-1ea920857d09" />
               
               <div style={{ display: 'flex', gap: '1rem' }}>
                 <input 
@@ -115,14 +146,17 @@ export default function Contact() {
               
               <button 
                 type="submit" 
+                disabled={loading}
                 style={{ 
-                  background: 'var(--accent-primary)', color: '#000', 
+                  background: loading ? 'var(--text-muted)' : 'var(--accent-primary)', 
+                  color: '#000', 
                   padding: '1rem', border: 'none', borderRadius: '8px',
-                  fontWeight: 600, fontSize: '1rem', cursor: 'pointer',
-                  transition: 'all 0.3s'
+                  fontWeight: 600, fontSize: '1rem', cursor: loading ? 'not-allowed' : 'pointer',
+                  transition: 'all 0.3s',
+                  opacity: loading ? 0.7 : 1
                 }}
               >
-                {data.send}
+                {loading ? (language === 'fr' ? 'Envoi en cours...' : 'Sending...') : data.send}
               </button>
             </form>
           )}
